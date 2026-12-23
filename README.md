@@ -19,6 +19,8 @@ My public projects connect around the same theme — structured, low-noise workf
 
 `.NET` · `C#` · `TypeScript` · `Angular` · `Node.js` · `Docker` · `MCP`
 
+---
+
 **Languages:** `FR` · `EN` · `PT`
 
 ---
